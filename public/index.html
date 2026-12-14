@@ -2,11 +2,12 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090d"><title>KIZUNA : Undercover VPA</title><link rel="stylesheet" href="/style.css"></head>
 <body><main>
 <header><img src="/assets/kizuna-black.jpg" alt="Logo KIZUNA"><div><strong>KIZUNA : UNDERCOVER VPA</strong><small>Version multijoueur en ligne · V3</small></div><span id="status" class="pill">Connexion…</span></header>
+<section class="panel"><details><summary>Accès maître du salon</summary><label>Mot de passe maître<input id="hostPassword" type="password" autocomplete="current-password"></label><button class="secondary" id="hostBtn">OUVRIR / GÉRER LE SALON</button></details></section>
 <section id="closed" class="panel center"><div class="symbol">🌸</div><h1>Le salon est fermé</h1><p>Le maître de jeu n'a pas encore ouvert le salon. Reviens un peu plus tard.</p></section>
 <section id="home" class="panel hidden">
 <h1>Rejoindre le salon officiel</h1><p>Un seul salon central. Dix joueurs maximum.</p>
 <label>Ton pseudonyme<input id="nickname" maxlength="18" placeholder="Ex. Akira"></label><button id="joinBtn">REJOINDRE LE SALON</button>
-<hr><details><summary>Accès maître du salon</summary><label>Mot de passe maître<input id="hostPassword" type="password" autocomplete="current-password"></label><button class="secondary" id="hostBtn">OUVRIR / GÉRER LE SALON</button></details>
+
 </section>
 <section id="lobby" class="panel hidden">
 <div class="row"><div><span class="pill">SALON OFFICIEL</span><h1>Salon d'attente</h1></div><b id="count">0/10</b></div>
